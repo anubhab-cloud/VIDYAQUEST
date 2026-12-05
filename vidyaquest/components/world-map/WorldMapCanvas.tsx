@@ -560,7 +560,7 @@ export function WorldMapCanvas({
         {authUser ? (
           <>
             <Link
-              href="/student/dashboard"
+              href="/student"
               className="flex items-center gap-1.5 rounded-xl border border-amber-300/70 bg-amber-400 px-3 py-2 text-xs font-extrabold text-slate-950 shadow-xl transition hover:brightness-105"
             >
               <span>Dashboard</span>

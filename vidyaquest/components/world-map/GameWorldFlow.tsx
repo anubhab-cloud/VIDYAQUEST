@@ -353,7 +353,7 @@ export function GameWorldFlow({ embedded = false }: { embedded?: boolean }) {
         onAuthenticated={(user) => {
           setAuthUser(user);
           void loadSubjects();
-          router.push('/student/dashboard');
+          router.push('/student');
         }}
       />
     </div>

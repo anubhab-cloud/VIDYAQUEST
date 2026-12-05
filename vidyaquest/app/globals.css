@@ -1,6 +1,17 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+
+/* Gamification RPG surface & scrollbar helpers */
+:root{--vq-navy:#071426;--vq-midnight:#0d1b2d;--vq-surface:#13253d;--vq-border:#233b59;--vq-gold:#f5b900;--vq-parchment:#e9dfc7}
+.vq-panel{background-color:#0d1b2d;border:1px solid #233b59;box-shadow:0 10px 26px rgba(3,9,18,.45)}
+.vq-parchment{background-color:#e9dfc7;color:#1c1914;border:2px solid #b89d68;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 8px 20px rgba(3,9,18,.4)}
+.vq-scroll::-webkit-scrollbar{width:6px;height:6px}
+.vq-scroll::-webkit-scrollbar-track{background:#071426}
+.vq-scroll::-webkit-scrollbar-thumb{background:#274060;border-radius:3px}
+.vq-scroll::-webkit-scrollbar-thumb:hover{background:#f5b900}
+@keyframes vq-unlock-pop{0%{opacity:0;transform:translateY(4px) scale(.97)}100%{opacity:1;transform:translateY(0) scale(1)}}
+.vq-unlock-reveal{animation:vq-unlock-pop .25s ease-out}
 @import "./student-portal.css";
 @import "./dashboard-polish.css";
 @import "./color-theme.css";

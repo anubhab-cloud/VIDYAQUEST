@@ -21,13 +21,33 @@ export function VirtualWorld3DView() {
           </p>
         </div>
 
-        <Link
-          href="/world"
-          className="inline-flex items-center gap-1.5 rounded-xl bg-[#111827] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-slate-800"
-        >
-          <span>Open Fullscreen World</span>
-          <span aria-hidden="true">↗</span>
-        </Link>
+        <div className="flex flex-wrap items-center gap-2">
+          <Link
+            href="/student/avatar"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 px-3 py-2 text-xs font-semibold text-[#172d4a] shadow-xs transition hover:bg-white"
+          >
+            3D Avatar
+          </Link>
+          <Link
+            href="/student/achievements"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 px-3 py-2 text-xs font-semibold text-[#172d4a] shadow-xs transition hover:bg-white"
+          >
+            Badges
+          </Link>
+          <Link
+            href="/student/leaderboard"
+            className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200/80 bg-white/80 px-3 py-2 text-xs font-semibold text-[#172d4a] shadow-xs transition hover:bg-white"
+          >
+            Rankings
+          </Link>
+          <Link
+            href="/world"
+            className="inline-flex items-center gap-1.5 rounded-xl bg-[#111827] px-3.5 py-2 text-xs font-semibold text-white shadow-sm transition hover:bg-slate-800"
+          >
+            <span>Open Fullscreen World</span>
+            <span aria-hidden="true">↗</span>
+          </Link>
+        </div>
       </div>
 
       <div className="overflow-hidden rounded-2xl border border-slate-200/80 shadow-[0_18px_50px_rgba(15,23,42,0.18)]">
