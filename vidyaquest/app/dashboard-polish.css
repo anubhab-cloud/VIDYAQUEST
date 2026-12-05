@@ -482,6 +482,8 @@
     --student-sidebar-expanded: 230px;
     --student-sidebar-width: var(--student-sidebar-expanded);
     grid-template-columns: var(--student-sidebar-width) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    min-height: 100dvh;
   }
 
   .student-portal--workspace .student-sidebar {

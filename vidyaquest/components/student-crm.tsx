@@ -150,7 +150,8 @@ export function StudentCrm({ user, previewDate }: { user: Pick<SessionUser, "id"
   const isOverview = activeTab === "overview"
   const tabIcon = NAV_ITEMS.find((item) => item.id === activeTab)?.icon
 
-  return <div className={`student-portal${isOverview ? "" : " student-portal--workspace"}${dyslexiaFont ? " student-readable" : ""}`}>
+  return <>
+    <div className={`student-portal${isOverview ? "" : " student-portal--workspace"}${dyslexiaFont ? " student-readable" : ""}`}>
     <a href="#student-main-content" className="student-skip-link">Skip to content</a>
     <aside className="student-sidebar">
       <div className="student-sidebar-panel">
@@ -223,6 +224,7 @@ export function StudentCrm({ user, previewDate }: { user: Pick<SessionUser, "id"
       <section className="rail-streak"><span className="streak-icon" aria-hidden="true">✦</span><div><b>Curiosity streak</b><p>Recorded activity in this browser.</p>{hasUnsaved && <p role="status">Recent activity could not be saved.</p>}</div><span className="streak-count">{year?.streak ?? "–"} <small>{year?.streak === 1 ? "day" : "days"}</small></span></section>
     </aside>}
     <SiteFooter year={previewDate.slice(0, 4)} student={{ language, onLanguageChange: setLanguage, onNavigate: selectFromFooter }} />
-    <FloatingVoxelChatbot studentName={firstName} />
   </div>
+  <FloatingVoxelChatbot studentName={firstName} />
+  </>
 }
