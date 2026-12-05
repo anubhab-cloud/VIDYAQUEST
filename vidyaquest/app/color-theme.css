@@ -171,8 +171,73 @@
   background: var(--vq-raised);
 }
 
+.dark .student-portal :is(.student-sidebar, .student-sidebar-panel, .passport-promo, .student-quest-card) {
+  border-color: var(--vq-border);
+}
+
+.dark .student-portal :is(.custom-check, .rail-task-check, .student-subtask-check, .rail-subtask-check) {
+  border-color: var(--vq-border);
+}
+
+.dark .student-portal .student-metric-icon {
+  box-shadow: inset 0 1px #ffffff1a, 0 3px 0 #00000033;
+}
+
+.dark .student-portal .student-metric-icon.blue {
+  background: var(--vq-tone-blue);
+  color: var(--vq-accent-blue);
+}
+
+.dark .student-portal .student-metric-icon.green {
+  background: var(--vq-tone-green);
+  color: var(--vq-accent-green);
+}
+
+.dark .student-portal .student-metric-icon.gold {
+  background: var(--vq-tone-amber);
+  color: var(--vq-accent-amber);
+}
+
+.dark .student-portal .student-metric-icon.violet {
+  background: var(--vq-tone-purple);
+  color: var(--vq-accent-purple);
+}
+
+.dark .student-portal .student-logout:hover {
+  background: var(--vq-tone-red);
+  color: var(--vq-accent-red);
+}
+
 .dark .student-portal .student-bars {
+  border-bottom-color: var(--vq-border);
   background: repeating-linear-gradient(to bottom, transparent 0 25px, var(--vq-border) 26px 27px);
+}
+
+@media (max-width: 680px) {
+  .dark .student-portal .top-search {
+    border-color: transparent;
+    background: transparent;
+  }
+
+  .dark .student-portal .top-search input {
+    border-color: var(--vq-border);
+    background: var(--vq-surface);
+    color: var(--vq-ink);
+  }
+}
+
+@media (max-width: 620px) {
+  .dark .student-portal .top-search {
+    border-color: var(--vq-border);
+    background: var(--vq-surface);
+    color: var(--vq-ink);
+  }
+
+  .dark .student-portal .top-search input {
+    border-color: transparent;
+    background: transparent;
+    color: var(--vq-ink);
+  }
 }
 
 .dark .student-portal .rail-streak { background: var(--vq-tone-amber); }
