@@ -4,7 +4,7 @@
  */
 export function toFriendlyStudentError(
   err: unknown,
-  fallback = 'Something went wrong while loading your adventure. Please try again.',
+  fallback = 'Unable to reach the game service right now. Check your connection and try again.',
 ): string {
   if (!(err instanceof Error)) return fallback;
   const msg = err.message.trim();

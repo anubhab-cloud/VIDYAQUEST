@@ -40,7 +40,7 @@ export function GameButton({
   type = 'button',
   ...rest
 }: GameButtonProps) {
-  const classes = `inline-flex items-center justify-center border font-extrabold uppercase tracking-wider transition-all duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B900] disabled:pointer-events-none disabled:opacity-50 ${VARIANT_CLASSES[variant]} ${SIZE_CLASSES[size]} ${className}`;
+  const classes = `inline-flex items-center justify-center border font-extrabold uppercase tracking-wider transition-[transform,filter,background-color] duration-150 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#F5B900] disabled:pointer-events-none disabled:opacity-50 ${VARIANT_CLASSES[variant]} ${SIZE_CLASSES[size]} ${className}`;
 
   if (href && !disabled) {
     return (

@@ -208,7 +208,7 @@ export function AdminPortal({ user }: { user: SessionUser }) {
                 {
                   label: "Avg. Engagement",
                   value: "89.4%",
-                  delta: "+4.2% vs benchmark",
+                  delta: "Sample term benchmark",
                   tone: "text-[color:light-dark(var(--color-amber-700),var(--vq-accent-amber))] bg-[color:light-dark(var(--color-amber-50),var(--vq-tone-amber))]",
                 },
               ].map((kpi) => (

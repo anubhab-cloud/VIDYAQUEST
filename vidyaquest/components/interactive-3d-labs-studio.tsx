@@ -235,7 +235,7 @@ export function Interactive3DLabsStudio() {
           key={activeLab.id}
           src={activeLab.url}
           title={activeLab.title}
-          className={`w-full border-0 bg-[#0b1324] transition-all duration-300 ${
+          className={`w-full border-0 bg-[#0b1324] transition-[height] duration-300 ${
             expanded ? "h-[740px]" : "h-[540px]"
           }`}
           allowFullScreen

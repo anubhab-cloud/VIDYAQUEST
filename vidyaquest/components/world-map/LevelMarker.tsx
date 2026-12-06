@@ -76,7 +76,7 @@ export const LevelMarker = memo(function LevelMarker({
         onBlur={() => setIsHovered(false)}
         onClick={() => onSelect(level, status)}
         className={[
-          'relative flex h-10 w-10 items-center justify-center rounded-full border-2 text-sm font-extrabold transition-shadow focus:outline-none sm:h-11 sm:w-11',
+          'relative flex h-10 w-10 items-center justify-center rounded-full border-2 text-sm font-extrabold transition-shadow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 focus-visible:ring-offset-2 sm:h-11 sm:w-11',
           isCompleted
             ? 'border-amber-200 bg-gradient-to-b from-amber-300 via-amber-400 to-amber-600 text-amber-950 shadow-[0_0_16px_rgba(251,191,36,0.85),0_3px_0_#78350f]'
             : isCurrent

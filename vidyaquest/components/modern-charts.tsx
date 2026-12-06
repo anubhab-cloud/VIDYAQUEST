@@ -261,7 +261,7 @@ export function ModernDonutChart({
                 strokeDasharray={`${Math.max(0, dash - 3)} ${circumference}`}
                 strokeDashoffset={offset}
                 strokeLinecap="round"
-                className="cursor-pointer transition-all duration-200"
+                className="cursor-pointer transition-[stroke-width] duration-200"
                 onMouseEnter={() => setHovered(idx)}
                 onMouseLeave={() => setHovered(null)}
               />

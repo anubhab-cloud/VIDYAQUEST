@@ -50,7 +50,7 @@ export function XpProgressBar({
         }`}
       >
         <div
-          className="h-full bg-[#F5B900] transition-all duration-500 ease-out"
+          className="h-full bg-[#F5B900] transition-[width] duration-500 ease-out"
           style={{ width: `${clamped}%` }}
         />
         {/* Subtle segmented RPG tick marks */}

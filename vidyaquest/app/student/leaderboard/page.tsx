@@ -513,8 +513,15 @@ export default function StudentLeaderboardPage() {
                     {entries.map((entry) => (
                       <tr
                         key={entry.studentId}
+                        tabIndex={0}
                         onClick={() => void handleOpenStudentDetails(entry.studentId)}
-                        className={`cursor-pointer transition ${
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            void handleOpenStudentDetails(entry.studentId);
+                          }
+                        }}
+                        className={`cursor-pointer transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 ${
                           entry.isCurrentUser
                             ? 'bg-emerald-500/15 hover:bg-emerald-500/20'
                             : 'hover:bg-slate-900/80'
@@ -622,12 +629,16 @@ export default function StudentLeaderboardPage() {
       {/* Public Student Profile Modal */}
       {(profileLoading || selectedProfile) && (
         <div
+          role="dialog"
+          aria-modal="true"
           className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm"
           onClick={() => setSelectedProfile(null)}
+          onKeyDown={(e) => {
+            if (e.key === 'Escape') setSelectedProfile(null);
+          }}
         >
           <div
             className="w-full max-w-md rounded-2xl border-2 border-amber-300/70 bg-slate-950 p-6 shadow-2xl"
-            onClick={(e) => e.stopPropagation()}
           >
             {profileLoading || !selectedProfile ? (
               <div className="h-48 animate-pulse rounded-xl bg-slate-900" />
